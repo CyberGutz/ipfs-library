@@ -19,6 +19,7 @@ export function parseCSV(file: any) {
                 capaFallback: linha.imageLinkFallback,
                 epub: linha.epubLink,
                 kindle: linha.kindleLink,
+                capaFallback2: linha.imageFallback2,
             }))),
             error: (error: Error) => reject(error)
         });

@@ -10,8 +10,9 @@
 	import BookPage from "./BookPage.svelte";
 	import Paginacao from "./Paginacao.svelte";
 	import { capturarConsole } from "$lib/logger.svelte";
-    import Logconsole from "./Logconsole.svelte";
+	import Logconsole from "./Logconsole.svelte";
 	import Filadownloads from "./Filadownloads.svelte";
+    import Capa from "./Capa.svelte";
 
 	let books = $state([]);
 	let selecionado = $state();
@@ -43,7 +44,11 @@
 
 	onMount(async () => {
 		capturarConsole();
+		console.time("Tempo de carregamento do site (nós provisionando= 3):");
 		await catalogSync();
+		console.timeEnd(
+			"Tempo de carregamento do site (nós provisionando = 3):",
+		);
 		const registros = await returnIdCount();
 		totalPaginas = Math.max(1, Math.ceil(registros / limit));
 		books = await bookList(page, limit);
@@ -103,7 +108,9 @@
 		IPFSBooks!
 	</button>
 
-	<nav class="flex flex-1 flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+	<nav
+		class="flex flex-1 flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+	>
 		<input
 			class="{campo} flex-1 sm:basis-48"
 			type="search"
@@ -169,13 +176,14 @@
 		<div
 			class="grid grid-cols-2 gap-3 p-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6"
 		>
-			{#each books as book}
+			{#each books as book (book.id)}
 				<button
 					onclick={() => (selecionado = book)}
 					class="flex flex-col bg-olive-200 text-center hover:bg-olive-800 hover:font-bold hover:text-amber-50"
 				>
-					<div class="aspect-[2/3] w-full">
-						<object
+					<div class="aspect-2/3 w-full">
+						<Capa {book}/>
+						<!-- <object
 							class="pointer-events-none size-full object-cover"
 							title="capa"
 							data={book.capa}
@@ -187,13 +195,20 @@
 								data="{book.capaFallback}.png"
 								type="image/png"
 							>
-								<img
-									class="size-full object-cover"
-									src="{book.capaFallback}.jpg"
-									alt="Capa de {book.titulo}"
-								/>
+								<object
+									class="pointer-events-none size-full object-cover"
+									title="capaFallbackJPG"
+									data="{book.capaFallback}.jpg"
+									type="image/jpeg"
+								>
+									<img
+										class="size-full object-cover"
+										src={book.capaFallback2}
+										alt="Capa de {book.titulo}"
+									/>
+								</object>
 							</object>
-						</object>
+						</object> -->
 					</div>
 					<p class="line-clamp-2 p-2">{book.titulo}</p>
 				</button>

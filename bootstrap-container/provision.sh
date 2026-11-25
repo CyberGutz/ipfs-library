@@ -8,8 +8,8 @@ INTERVALO=21600        # re-checagem dos pins: 6h
 STATUS_INTERVALO=300   # status do nó (pares, bitswap, banda): 5 min
 
 CSV_CID=bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74
-BOOKS_CID=bafybeie62easb72odjenpgkmjacw5c6kyrjkzytuxwn2qb42lhujgsajse
-SITE_IPNS=k51qzi5uqu5dhw230sl4tw3i5al7nutobz1j9g0jv9yqxtia56ckfnw24hy06a
+BOOKS_CID=QmX6cxAVKkEKjjPfBPSqZpjdXexPxpwGXoNEFQn5yBrafo
+SITE_IPNS=QmQTRUoz6r7c4w2DASiW2bebMZ4h2qfSzKzTKxcHayUPNR
 
 mkdir -p /logs
 

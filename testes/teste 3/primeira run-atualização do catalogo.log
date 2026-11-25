@@ -1,0 +1,33 @@
+16:19:50.897 1. Banco vazio! Iniciando a busca pelo CID na rede 2.DET661ki.js:97:10194
+16:19:51.250 [download] lendo CID bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74 2.DET661ki.js:97:10194
+16:23:19.845 2. Arquivo encontrado e baixado! Tamanho: 3007381 2.DET661ki.js:97:10194
+16:23:19.989 2.1 Arquivo em texto:  
+105,100,44,116,121,112,101,44,114,101,108,101,97,115,101,68,97,116,101,44,116,105,116,108,101,44,108,97,110,103,117,97,103,101,44,97,117,116,104,111,114,44,116,97,103,115,44,105,115,98,110,44,99,97,116,101,103,111,114,105,101,115,44,99,105,100,44,103,101,110,101,114,111,44,105,109,97,103,101,76,105,110,107,44,105,109,97,103,101,76,105,110,107,70,97,108,108,98,97,99,107,44,101,112,117,98,76,105,110,107,44,107,105,110,100,108,101,76,105,110,107,10,53,49,55,57,50,44,84,101,120,116,44,50,48,49,54,45,48,52,45,49,57,44,65,32,68,101,98,116,32,111,102,32,72,111,110,111,114,58,32,84,104,101,32,83,116,111,114,121,32,111,102,32,71,101,114,97,108,100,32,76,97,110,101,39,115,32,83,117,99,99,101,115,115,32,105,110,32,116,104,101,32,70,97,114,32,87,101,115,116,44,101,110,44,34,65,108,103,101,114,44,32,72,111,114,97,116,105,111,44,32,74,114,46,44,32,49,56,51,50,45,49,56,57,57,59,32,68,97,118,105,115,44,32,74,46,32,87,97,116,115,111,110,44,32,49,56,55,48,45,49,57,53,57,32,91,73,108,108,117,115,116,114,…
+2.DET661ki.js:97:10194
+16:23:20.013 3. Iniciando o processamento do CSV... 2.DET661ki.js:97:10194
+16:23:23.278 3.1 Arquivo parseado:  
+Array(5000) [ {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, … ]
+2.DET661ki.js:97:10194
+16:23:23.339 3.2 DB:  
+Object { db: {…}, _tx: undefined, name: "livros", schema: {…}, hook: t(t, r), core: {…} }
+2.DET661ki.js:97:10194
+16:23:23.344 3.3 Tentando Pinar o CID do CSV: bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74 2.DET661ki.js:97:10194
+16:23:23.345 Tentativa de pinar o cid na rede 
+Object { code: 112, version: 1, multihash: {…}, bytes: Uint8Array(36), "/": Uint8Array(36), Symbol("Symbol.toStringTag"): "CID" }
+2.DET661ki.js:97:10194
+16:23:23.390 Pinado bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74 2.DET661ki.js:97:10194
+16:23:23.437 Pinado bafkreibd3gop3m4qclsuiqdiushcaz67syeqnmbhqgybio2c633hamflsa 2.DET661ki.js:97:10194
+16:23:23.482 Pinado bafkreiepjdz5btp7zcjag7yhiikju7afrrvm3672wihuughomdtorkvocy 2.DET661ki.js:97:10194
+16:23:23.490 Pinado bafkreihblvnvkie5j2sqmyti32qi3djxoa742luahd6gmtr35ix4jnoona 2.DET661ki.js:97:10194
+16:23:23.516 Pinado bafkreihyixebj2xixjvc5jltez2eqtwl3524x2e7ap5r3d7vffuafdrcju 2.DET661ki.js:97:10194
+16:23:23.529 Pinado bafkreifmey7wbh2utwltbhihnmeesae4yr2nwjp6ryu4ebreyukr2g7mma 2.DET661ki.js:97:10194
+16:23:23.543 Pinado bafkreid7m6aesk6cvjr3pebcamufr3522kf4xfky6i5puk6a2izzmd2g5m 2.DET661ki.js:97:10194
+16:23:23.555 Pinado bafkreie5h7ix7efxpro7ytqqrx442jxbn4eezt5zwrcneiqbbktvsi4lwy 2.DET661ki.js:97:10194
+16:23:23.579 Pinado bafkreig6u4gopirglehph4dollupiim4cgyg55nlferi74a2izdmeq6yri 2.DET661ki.js:97:10194
+16:23:23.596 Pinado bafkreia4e4z2vigz6yjrde5ozubii5433rwo6usfphi3rg63rpirdeayda 2.DET661ki.js:97:10194
+16:23:23.605 Pinado bafkreiejtc6v2enzvevgugxwnzkom7abpyspzuyvyptqo7x3iw7bpdgika 2.DET661ki.js:97:10194
+16:23:23.622 Pinado bafkreiesgzc3anny5gmfvn5ai5egviqtlzptpaojanyuqgjn5lpec4bsiy 2.DET661ki.js:97:10194
+16:23:23.637 Pinado bafkreialfm4haspvh6vlrhsyjxvg2xwdlwxaj7nkfygo5eisa6g5a23nz4 2.DET661ki.js:97:10194
+16:23:23.643 O CID bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74 se ma nteu pinado com sucesso 2.DET661ki.js:97:10194
+16:23:23.644 4. Finalizado! 2.DET661ki.js:97:10194
+16:23:23.645 Tempo de carregamento do site:: 212849ms - timer encerrado 2.DET661ki.js:98:1708

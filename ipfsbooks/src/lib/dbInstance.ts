@@ -18,6 +18,7 @@ export interface Livro {
     capaFallback: string;
     epub: string;
     kindle: string;
+    capaFallback2: string;
 }
 
 
@@ -26,7 +27,7 @@ const db = new Dexie('AcervoDB') as Dexie & {
 };
 
 db.version(1).stores({
-    livros: '++id, formato, ano, titulo, lingua, autor, tags, isbn, categorias, cid, genero, capa, capaFallback, epub, kindle'
+    livros: '++id, formato, ano, titulo, lingua, autor, tags, isbn, categorias, cid, genero, capa, capaFallback, epub, kindle, capaFallback2'
 });
 
 export { db };
@@ -35,7 +36,7 @@ export async function catalogSync() {
     if (await db.livros.count() <= 0) {
         try {
             console.log("1. Banco vazio! Iniciando a busca pelo CID na rede")
-            const arq = await readCID('bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74'); // CID está no pinata, pra contornar meus problemas com CGNAT.
+            const arq = await readCID('bafybeifoy3x5hmg64dt4ku2avbghsud4eyxdwvjwitbt57fv552v5hgqvu'); // CID está no pinata, pra contornar meus problemas com CGNAT.
 
             console.log("2. Arquivo encontrado e baixado! Tamanho:", arq.length);
             console.log("2.1 Arquivo em texto: ", arq.toString());
@@ -47,8 +48,8 @@ export async function catalogSync() {
             console.log("3.1 Arquivo parseado: ", parsed);
             console.log("3.2 DB: ", db.livros);
 
-            console.log("3.3 Tentando Pinar o CID do CSV: bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74")
-            await pinCID("bafybeieqjjcdiz4hx3jh6txzjooqsm7bfnnbs5udnzs7gqrk4zpecrbe74", arq);
+            // console.log("3.3 Tentando Pinar o CID do CSV: bafybeifoy3x5hmg64dt4ku2avbghsud4eyxdwvjwitbt57fv552v5hgqvu")
+            // await pinCID("bafybeifoy3x5hmg64dt4ku2avbghsud4eyxdwvjwitbt57fv552v5hgqvu", arq);
 
             console.log("4. Finalizado!");
         }
